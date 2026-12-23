@@ -35,7 +35,7 @@ O cenário está marcado com `test.fail()`: a falha é esperada, por isso o Play
 
 ## Como executar
 
-Clone os dois repositórios e instale as dependencias:
+Clone os dois repositórios e instale as dependências:
 
 ```bash
 git clone https://github.com/tcamargo89/Portifolio.git
